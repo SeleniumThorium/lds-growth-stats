@@ -73,6 +73,13 @@ const sideProjects = [
     href: "/BiblicalRevisions",
     stack: ["Next.js", "TypeScript", "Editorial Design"],
   },
+  {
+    title: "Names of Christ",
+    description:
+      "A searchable index of 370 names and titles of Jesus Christ from the Old Testament, New Testament, Book of Mormon, and Talmage's Jesus the Christ — grouped by root name, with a verse for each scripture title.",
+    href: "/NamesOfChrist",
+    stack: ["Next.js", "TypeScript", "Editorial Design"],
+  },
 ];
 
 const LINKEDIN_URL = "https://www.linkedin.com/in/sethmanwaring/";
